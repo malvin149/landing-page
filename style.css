@@ -36,3 +36,31 @@ a {
 ul {
     list-style-type: none;
 }
+
+.site-header {
+    background-color: var(--color-dark);
+    color: var(--color-white);
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 16px 48px;
+}
+
+.nav-list {
+    display: flex;
+    gap: 16px;
+}
+
+.nav-list a {
+    color: var(--color-text-secondary);
+    font-size: 1.125rem;
+}
+
+.nav-list a:hover {
+    color: var(--color-text-primary);
+}
