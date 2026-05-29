@@ -51,6 +51,12 @@ ul {
     padding: 16px 48px;
 }
 
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-white);
+}
+
 .nav-list {
     display: flex;
     gap: 16px;
@@ -63,4 +69,43 @@ ul {
 
 .nav-list a:hover {
     color: var(--color-text-primary);
+}
+
+.hero {
+    background-color: var(--color-dark);
+    color: var(--color-white);
+}
+
+.hero-inner {
+    display: flex;
+    gap: 32px;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 48px 32px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    color: var(--color-text-primary);
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.hero-text p {
+    color: var(--color-text-secondary);
+    font-size: 1.125rem;
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+
+.hero-img {
+    flex: 1;
+    max-width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: var(--radius);
 }
