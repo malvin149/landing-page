@@ -99,7 +99,7 @@ ul {
     display: flex;
     align-items: center;
     gap: 32px;
-    padding: 48px 32px;
+    padding: 64px 48px;
 }
 
 .hero-text {
@@ -193,6 +193,10 @@ ul {
 
 .testimonial {
     background-color: var(--color-quote-bg);
+}
+
+.testimonial-inner {
+    max-width: 800px;
 }
 
 .testimonial blockquote p {
